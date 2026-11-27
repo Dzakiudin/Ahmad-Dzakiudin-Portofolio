@@ -20,16 +20,16 @@ export const PathSection: React.FC = () => {
           {/* Section Header */}
           <div className="section-shell relative z-20">
             <div className="text-[11px] sm:text-[0.6875rem] font-mono-code uppercase tracking-wider text-emerald-800 font-semibold mb-1">
-              Chronology · 2019 — 2026
+              Background · 2019 — 2026
             </div>
             <h2
               className="font-display-serif text-3xl sm:text-5xl font-extrabold tracking-tight"
               style={{ color: 'var(--text-dark)' }}
             >
-              The path so far
+              Experience &amp; education
             </h2>
             <p className="text-xs sm:text-sm mt-1.5 leading-relaxed" style={{ color: 'var(--text-muted)' }}>
-              Newest first. Seven years of building &amp; troubleshooting systems, from SMKN 1 Sumenep to UNIBA Madura.
+              A chronological overview of my academic background and hands-on IT and software work.
             </p>
           </div>
 
@@ -89,7 +89,15 @@ export const PathSection: React.FC = () => {
                     </div>
 
                     <div className="relative z-10 w-36 h-36 sm:w-44 sm:h-44 lg:w-52 lg:h-52 rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-emerald-100 shrink-0 rotate-[-4deg] hover:rotate-0 transition-transform duration-500">
-                      <img src={m.image} alt={m.title} className="w-full h-full object-cover" decoding="async" />
+                      <img
+                        src={m.image}
+                        alt={m.title}
+                        width={208}
+                        height={208}
+                        className="w-full h-full object-cover"
+                        loading="lazy"
+                        decoding="async"
+                      />
                     </div>
 
                     <div className="relative z-10 space-y-2.5 max-w-md">

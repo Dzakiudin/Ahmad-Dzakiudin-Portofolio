@@ -23,6 +23,7 @@ export const CaseModal: React.FC<CaseModalProps> = ({ card, onClose }) => {
             id="modal-img"
             src={card.realScreenshot || card.image}
             alt={card.title}
+            decoding="async"
             className="w-full h-full object-cover"
           />
           <div className="absolute inset-0 bg-gradient-to-t from-[#0D231A]/80 via-transparent to-transparent"></div>
@@ -72,7 +73,7 @@ export const CaseModal: React.FC<CaseModalProps> = ({ card, onClose }) => {
           </p>
           <div className="p-4 rounded-2xl bg-[#E8F4E5] border border-emerald-800/15 space-y-1.5">
             <div className="text-[10px] font-mono-code uppercase tracking-wider text-emerald-900 font-bold">
-              System Architecture &amp; Production Pipeline
+              Architecture Overview
             </div>
             <div id="modal-arch-pipeline" className="font-mono-code text-[11px] text-[#122418] leading-relaxed">
               {card.archPipeline}

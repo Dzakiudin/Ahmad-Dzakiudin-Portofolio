@@ -502,9 +502,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenCv, onShow
       {/* Studio Ghibli Twilight Emerald Meadow + Glowing Fireflies + Crescent Moon Background */}
       <div className="absolute inset-0 z-0">
         <img
-          src="assets/mlm.png"
+          src="assets/mlm.webp"
+          srcSet="assets/mlm-mobile.webp 828w, assets/mlm.webp 1600w"
+          sizes="100vw"
+          width={1600}
+          height={900}
           alt="Studio Ghibli Starry Twilight over Green Wildflower Meadow"
           className="w-full h-full object-cover object-center select-none scale-[1.02]"
+          loading="lazy"
           decoding="async"
         />
         <div className="absolute inset-0 bg-gradient-to-b from-[#071A1E]/45 via-transparent to-[#071D15]/80 pointer-events-none"></div>
@@ -515,21 +520,20 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenCv, onShow
         <div className="space-y-3 sm:space-y-3.5 max-w-xl pointer-events-auto">
           <div className="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-emerald-950/60 backdrop-blur-md border border-emerald-300/25 text-[10px] sm:text-[0.6875rem] font-mono-code text-emerald-200">
             <span className="w-2 h-2 rounded-full bg-lime-300 animate-pulse"></span>
-            <span>FULL-SCREEN TWILIGHT MEADOW · SUMENEP, ID</span>
+            <span>Contact · Sumenep, Indonesia</span>
           </div>
           <h2 className="font-display-serif text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white drop-shadow-md leading-[1.05]">
-            Send me a <br className="hidden sm:inline" />
-            paper plane.
+            Get in touch.
           </h2>
           <p className="text-xs sm:text-sm text-white/90 leading-relaxed max-w-md">
-            Write to me at{' '}
+            Email me directly at{' '}
             <a
               href="mailto:dzakiudin07@gmail.com"
               className="underline font-bold text-emerald-200 hover:text-white"
             >
               dzakiudin07@gmail.com
             </a>
-            . Or pull the plane back across the firefly meadow and land it in the mailbox.
+            , or launch the paper plane into the mailbox.
           </p>
           <div className="flex flex-wrap items-center gap-2 sm:gap-2.5 pt-1 text-xs">
             <span id="plane-step-1" className={stepClass(1)}>
@@ -673,14 +677,14 @@ export const ContactSection: React.FC<ContactSectionProps> = ({ onOpenCv, onShow
         </div>
 
         <div className="text-[11px] sm:text-[0.6875rem] text-white/80 pointer-events-auto">
-          Ahmad Dzakiudin, full-stack developer &amp; AI system builder. Studio Ghibli meadow edition, 2026.
+          © 2026 Ahmad Dzakiudin · Software Engineer.
           <button
             id="btn-night-psst"
             type="button"
             onClick={onOpenCv}
             className="underline hover:text-emerald-200 cursor-pointer ml-1"
           >
-            Psst, type hire.
+            View CV.
           </button>
         </div>
       </div>

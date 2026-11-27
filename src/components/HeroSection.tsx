@@ -144,9 +144,14 @@ export const HeroSection: React.FC = () => {
         >
           <div id="hero-parallax-layer" className="relative w-full h-full gpu-layer scale-[1.05]">
             <img
-              src="assets/bg.png"
+              src="assets/bg.webp"
+              srcSet="assets/bg-mobile.webp 828w, assets/bg.webp 1600w"
+              sizes="100vw"
+              width={1600}
+              height={894}
               alt="Studio Ghibli Green Meadow Desk Illustration"
               className="w-full h-full object-cover object-[50%_62%] select-none"
+              {...({ fetchpriority: 'high' } as React.ImgHTMLAttributes<HTMLImageElement>)}
               decoding="async"
             />
             {/* Soft top sky mist so headline is ultra-legible while keeping the desk & meadow clear below */}
@@ -238,7 +243,7 @@ export const HeroSection: React.FC = () => {
         >
           <div className="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/88 backdrop-blur-md border border-emerald-900/10 text-[10.5px] sm:text-[0.6875rem] font-mono-code text-emerald-900 shadow-2xs">
             <span className="w-2 h-2 rounded-full bg-emerald-600 animate-pulse"></span>
-            <span>SUMENEP, EAST JAVA · UNIBA MADURA CS · 25+ SHIPPED REPOS</span>
+            <span>Software Engineer · Sumenep, Indonesia</span>
           </div>
           <h1
             className="font-display-serif text-2xl sm:text-4xl md:text-[3.35rem] font-extrabold tracking-tight leading-[1.08] text-[#102216]"
@@ -246,21 +251,17 @@ export const HeroSection: React.FC = () => {
               textShadow: '0 2px 24px rgba(255,255,255,0.95), 0 1px 3px rgba(255,255,255,0.9)',
             }}
           >
-            I engineer AI systems people can steer, <br className="hidden sm:inline" />
-            at production scale.
+            Software built to be reliable, <br className="hidden sm:inline" />
+            clear, and easy to maintain.
           </h1>
           <p
             className="text-xs sm:text-[0.95rem] md:text-base leading-relaxed text-[#1B3323] max-w-2xl mx-auto font-medium px-2"
             style={{ textShadow: '0 1px 14px rgba(255,255,255,0.95)' }}
           >
-            Full-stack developer with{' '}
-            <strong className="font-bold text-[#102216] underline decoration-[#1E7E3A] decoration-2 underline-offset-2">
-              25+ shipped repositories
-            </strong>
-            . Studying Computer Science at <strong className="font-bold text-[#102216]">UNIBA Madura</strong>,
-            prototyping in code, and building{' '}
-            <strong className="font-bold text-[#102216]">Go, Next.js, Gemini Pro AI</strong> &amp;{' '}
-            <strong className="font-bold text-[#102216]">PostgreSQL</strong> platforms.
+            I&apos;m <strong className="font-bold text-[#102216]">Ahmad Dzakiudin</strong>, a Computer Science student
+            at <strong className="font-bold text-[#102216]">UNIBA Madura</strong>. I design and build web
+            applications, backend services, and practical tools with{' '}
+            <strong className="font-bold text-[#102216]">TypeScript, Go, and PostgreSQL</strong>.
           </p>
         </div>
 
@@ -272,10 +273,10 @@ export const HeroSection: React.FC = () => {
                 <rect x="3.5" y="1.5" width="9" height="13" rx="4.5" stroke="currentColor" strokeWidth="1.4" />
                 <circle cx="8" cy="5.2" r="1" fill="currentColor" />
               </svg>
-              <span>Scroll into the laptop</span>
+              <span>Scroll to explore</span>
             </span>
             <a href="#work" className="text-[#A7F3D0] hover:text-white transition-colors font-semibold">
-              or jump to the work →
+              or jump to projects →
             </a>
           </div>
         </div>

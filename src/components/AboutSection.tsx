@@ -105,9 +105,12 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
             {/* Arch Frame */}
             <div className="rounded-t-[180px] sm:rounded-t-[11.25rem] rounded-b-3xl overflow-hidden border-[5px] border-white shadow-2xl bg-[#DFEFE0]">
               <img
-                src="assets/me.png"
+                src="assets/me.webp"
                 alt="Ahmad Dzakiudin Studio Ghibli Meadow Portrait"
+                width={700}
+                height={914}
                 className="w-full aspect-[3/4] block object-cover object-top hover:scale-105 transition-transform duration-700"
+                loading="lazy"
                 decoding="async"
               />
             </div>
@@ -124,7 +127,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
               <span className="w-6 h-6 rounded-full bg-[#1E7E3A] text-white flex items-center justify-center text-[11px] sm:text-[0.6875rem] font-bold shrink-0">
                 D
               </span>
-              <span className="leading-snug">Keen eye for detail</span>
+              <span className="leading-snug">Attention to detail</span>
             </button>
 
             <button
@@ -137,7 +140,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
               <span className="w-6 h-6 rounded-full bg-[#1B76B5] text-white flex items-center justify-center text-[11px] sm:text-[0.6875rem] font-bold shrink-0">
                 A
               </span>
-              <span className="leading-snug">Systems builder by training</span>
+              <span className="leading-snug">Systems mindset</span>
             </button>
 
             <button
@@ -150,7 +153,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
               <span className="w-6 h-6 rounded-full bg-[#D97706] text-white flex items-center justify-center text-[11px] sm:text-[0.6875rem] font-bold shrink-0">
                 B
               </span>
-              <span className="leading-snug">Prototypes in code</span>
+              <span className="leading-snug">Code-first prototyping</span>
             </button>
 
             <button
@@ -163,7 +166,7 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
               <span className="w-6 h-6 rounded-full bg-[#1E7E3A] text-white flex items-center justify-center text-[11px] sm:text-[0.6875rem] font-bold shrink-0">
                 C
               </span>
-              <span className="leading-snug">Hardware troubleshooter</span>
+              <span className="leading-snug">Hardware &amp; networking</span>
             </button>
           </div>
         </div>
@@ -172,33 +175,33 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
         <div className="lg:col-span-7 space-y-7 sm:space-y-8 reveal-up">
           <div className="space-y-3">
             <div className="text-[11px] sm:text-[0.6875rem] font-mono-code uppercase tracking-wider text-emerald-800 font-semibold">
-              Engineering Philosophy &amp; Craft
+              About
             </div>
             <h2
               className="font-display-serif text-2xl sm:text-3xl lg:text-[2.45rem] font-extrabold leading-[1.18] tracking-tight"
               style={{ color: 'var(--text-dark)' }}
             >
-              I started in hardware &amp; networks, so I design in systems, and I prototype in code because the real thing teaches more than a mockup.
+              I started in hardware and networking, which shaped how I approach software systems today.
             </h2>
           </div>
 
           <div className="space-y-4 text-sm sm:text-[0.96875rem] leading-relaxed" style={{ color: 'var(--text-body)' }}>
             <p>
-              My work lives where businesses and users need deterministic control: AI that calculates multi-tier production costs with you, retail POS checkouts that never drop a ledger entry, and digital document libraries that work offline. I like messy operational problems, talking to users early, and shipping real repositories.
+              I focus on building dependable software for everyday operational workflows — from attendance and payroll platforms to inventory ledgers and offline-capable web tools. I prioritize clear architecture, consistent data models, and maintainable code over unnecessary complexity.
             </p>
             <p>
-              I start from &ldquo;this can be automated&rdquo; and work out the how on the way. Like wind across a green valley, I find a path and keep moving: a cross-platform Gemini Pro cost calculator, a PostgreSQL stock mutation ledger, or 20+ open-source repositories built from Sumenep, East Java.
+              Based in Sumenep, East Java, I study Computer Science at UNIBA Madura while building web applications, backend services, and open-source utilities.
             </p>
           </div>
 
-          {/* 3 Big Botanical Stat Cards with Generous Padding & Gap */}
+          {/* 3 Clean Summary Cards */}
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5 pt-1">
             <div className="work-card p-5 sm:p-6">
               <div className="font-display-serif text-3xl sm:text-4xl font-extrabold" style={{ color: 'var(--accent-rust)' }}>
-                7+
+                2019
               </div>
               <div className="text-xs sm:text-[0.8125rem] mt-2.5 leading-relaxed" style={{ color: 'var(--text-body)' }}>
-                years troubleshooting hardware &amp; shipping software
+                Started hands-on hardware diagnostics, OS maintenance, and network support
               </div>
             </div>
             <div
@@ -215,21 +218,21 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
                 className="font-display-serif text-2xl sm:text-[1.6rem] font-extrabold leading-tight pr-7"
                 style={{ color: 'var(--accent-rust)' }}
               >
-                Gemini AI engine
+                Core Stack
               </div>
               <div className="text-xs sm:text-[0.8125rem] mt-2.5 leading-relaxed" style={{ color: 'var(--text-body)' }}>
-                Automated COGS / HPP derivative calculator across Android, iOS &amp; Web.
+                TypeScript, Go, React, Next.js, PostgreSQL, and Redis for end-to-end web systems.
               </div>
             </div>
             <div className="work-card p-5 sm:p-6 relative">
               <span className="absolute top-4 right-4 text-xs font-bold" style={{ color: 'var(--accent-rust)' }}>
                 →
               </span>
-              <div className="font-display-serif text-3xl sm:text-4xl font-extrabold" style={{ color: 'var(--accent-rust)' }}>
-                50k+
+              <div className="font-display-serif text-2xl sm:text-[1.6rem] font-extrabold leading-tight" style={{ color: 'var(--accent-rust)' }}>
+                Open Source
               </div>
               <div className="text-xs sm:text-[0.8125rem] mt-2.5 leading-relaxed" style={{ color: 'var(--text-body)' }}>
-                daily transactions supported on PostgreSQL + Prisma ledgers
+                Public GitHub repositories covering web apps, CLI tools, and workflow utilities
               </div>
             </div>
           </div>
@@ -331,10 +334,10 @@ export const AboutSection: React.FC<AboutSectionProps> = ({ onShowToast }) => {
             {/* Right 7 Cols: Title + Copy + Listen / Sketch / Prototype / Test / Lift */}
             <div className="sm:col-span-7 space-y-3">
               <h3 className="font-display-serif text-lg sm:text-xl font-extrabold" style={{ color: 'var(--text-dark)' }}>
-                Off screen, I tune systems &amp; lift
+                Outside of work
               </h3>
               <p className="text-xs sm:text-[0.8125rem] leading-relaxed" style={{ color: 'var(--text-body)' }}>
-                Trained in hardware troubleshooting since 2019. It runs on the same rule as software architecture: heavy core plates on the inside, precision increments on the outside. <strong>Tap to load it.</strong>
+                Strength training and hardware repair follow the same principle as software engineering: build a solid foundation first, then iterate in small, measurable increments. <strong>Tap to load it.</strong>
               </p>
               <div className="flex flex-wrap gap-2 pt-1.5">
                 {LIFT_NAMES.map((name, idx) => {

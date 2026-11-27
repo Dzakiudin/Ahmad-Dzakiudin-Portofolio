@@ -42,7 +42,13 @@ function hashPathFixPlugin(): Plugin {
         return tryResolveFile(path.join(__dirname, source));
       }
 
-      if ((source.startsWith('./') || source.startsWith('../')) && importer && !importer.startsWith('\0')) {
+      if (
+        (source.startsWith('./') || source.startsWith('../')) &&
+        importer &&
+        !importer.startsWith('\0') &&
+        importer.includes('#') &&
+        !importer.includes('node_modules')
+      ) {
         const cleanImporter = importer.split('?')[0];
         const dir = path.dirname(cleanImporter);
         return tryResolveFile(path.resolve(dir, source));
@@ -51,8 +57,9 @@ function hashPathFixPlugin(): Plugin {
       return null;
     },
     load(id) {
-      if (id.startsWith('\0') || !id.includes('#') || id.includes('node_modules')) return null;
+      if (id.startsWith('\0') || !id.includes('#')) return null;
       const cleanId = id.split('?')[0];
+      if (!/\.(?:[cm]?[jt]sx?|css|json|svg|html)$/i.test(cleanId)) return null;
       if (fs.existsSync(cleanId) && fs.statSync(cleanId).isFile()) {
         return fs.readFileSync(cleanId, 'utf-8');
       }
@@ -62,7 +69,10 @@ function hashPathFixPlugin(): Plugin {
 }
 
 export default defineConfig({
-  cacheDir: path.join(os.tmpdir(), 'vite-cache-ahmad-dzakiudin-portfolio'),
+  cacheDir: path.join(os.tmpdir(), 'vite-cache-ahmad-dzakiudin-portfolio-v2'),
+  resolve: {
+    dedupe: ['react', 'react-dom'],
+  },
   optimizeDeps: {
     include: ['react', 'react-dom', 'react-dom/client', 'react/jsx-runtime', 'react/jsx-dev-runtime'],
   },

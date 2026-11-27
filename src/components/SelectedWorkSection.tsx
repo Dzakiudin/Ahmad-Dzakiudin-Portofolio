@@ -62,7 +62,7 @@ export const SelectedWorkSection: React.FC<SelectedWorkSectionProps> = ({ onSele
             <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-3 mb-5 sm:mb-7">
               <div>
                 <div className="text-[11px] sm:text-[0.6875rem] font-mono-code uppercase tracking-wider text-emerald-800 font-semibold mb-1">
-                  Production Engineering &amp; AI Systems
+                  Featured Projects
                 </div>
                 <h2
                   className="font-display-serif text-3xl sm:text-5xl font-extrabold tracking-tight"
@@ -73,7 +73,7 @@ export const SelectedWorkSection: React.FC<SelectedWorkSectionProps> = ({ onSele
               </div>
               <div className="flex items-center gap-3">
                 <span className="text-xs sm:text-sm font-medium" style={{ color: 'var(--text-muted)' }}>
-                  Seven flagship systems, newest first · Scroll to glide
+                  Recent engineering projects, newest first · Scroll to browse
                 </span>
                 <div className="sr-only" aria-hidden="true">
                   <button id="btn-work-prev" type="button" onClick={handlePrev}>
@@ -102,7 +102,10 @@ export const SelectedWorkSection: React.FC<SelectedWorkSectionProps> = ({ onSele
                         <img
                           src={c.image}
                           alt={c.title}
+                          width={392}
+                          height={208}
                           className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700 ease-out"
+                          loading="lazy"
                           decoding="async"
                         />
                         <div className="absolute inset-0 bg-gradient-to-t from-black/20 via-transparent to-black/10 pointer-events-none"></div>
@@ -185,17 +188,17 @@ export const SelectedWorkSection: React.FC<SelectedWorkSectionProps> = ({ onSele
         <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-14 reveal-up">
           <div>
             <div className="text-[11px] sm:text-[0.6875rem] font-mono-code uppercase tracking-wider text-emerald-800 font-semibold mb-1.5">
-              Open-Source Repositories &amp; Public Sector IT
+              Additional Projects &amp; Field Work
             </div>
             <h3
               className="font-display-serif text-3xl sm:text-5xl font-extrabold tracking-tight"
               style={{ color: 'var(--text-dark)' }}
             >
-              Also on the desk
+              More projects
             </h3>
           </div>
           <p className="text-xs sm:text-sm max-w-md sm:text-right leading-relaxed" style={{ color: 'var(--text-muted)' }}>
-            Autonomous Python AI agents, Svelte 5 &amp; Astro web apps, network monitoring daemons, browser extensions, and legislative IT ops.
+            Web applications, developer utilities, browser extensions, and public-sector IT support work.
           </p>
         </div>
 
@@ -211,7 +214,10 @@ export const SelectedWorkSection: React.FC<SelectedWorkSectionProps> = ({ onSele
                   <img
                     src={c.image}
                     alt={c.title}
+                    width={320}
+                    height={160}
                     className="w-full h-full object-cover hover:scale-105 transition-transform duration-700 ease-out"
+                    loading="lazy"
                     decoding="async"
                   />
                 </div>

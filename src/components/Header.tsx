@@ -83,8 +83,11 @@ export const Header: React.FC<HeaderProps> = ({ onOpenCv, onShowToast }) => {
             className="floating-pill pointer-events-auto pl-2 pr-3.5 sm:pl-2.5 sm:pr-5 py-1.5 sm:py-2 rounded-full flex items-center gap-2.5 sm:gap-3 hover:scale-[1.02] transition-transform shrink-0"
           >
             <img
-              src="assets/me.png"
+              src="assets/me-avatar.webp"
               alt="Ahmad Dzakiudin"
+              width={36}
+              height={36}
+              decoding="async"
               className="w-8 h-8 sm:w-9 sm:h-9 rounded-full object-cover border border-emerald-800/25"
             />
             <div className="leading-tight">
@@ -99,7 +102,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenCv, onShowToast }) => {
                 style={{ color: 'var(--text-muted)' }}
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 inline-block"></span>
-                <span>Full-stack &amp; AI engineer</span>
+                <span>Software Engineer</span>
               </div>
             </div>
           </a>
@@ -110,10 +113,10 @@ export const Header: React.FC<HeaderProps> = ({ onOpenCv, onShowToast }) => {
             style={{ color: 'var(--text-body)' }}
           >
             <a href="#work" className="px-3.5 py-1 rounded-full hover:bg-emerald-950/5 transition-colors whitespace-nowrap">
-              Work
+              Projects
             </a>
             <a href="#path" className="px-3.5 py-1 rounded-full hover:bg-emerald-950/5 transition-colors whitespace-nowrap">
-              Path
+              Experience
             </a>
             <a href="#about" className="px-3.5 py-1 rounded-full hover:bg-emerald-950/5 transition-colors whitespace-nowrap">
               About
@@ -203,7 +206,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenCv, onShowToast }) => {
                 onClick={handleMobileNavClick}
                 className="px-3.5 py-2.5 rounded-2xl bg-white/85 hover:bg-emerald-50 border border-emerald-900/10 flex items-center justify-between transition-colors"
               >
-                <span>Work</span>
+                <span>Projects</span>
                 <span className="text-[#1E7E3A] text-[11px]">→</span>
               </a>
               <a
@@ -211,7 +214,7 @@ export const Header: React.FC<HeaderProps> = ({ onOpenCv, onShowToast }) => {
                 onClick={handleMobileNavClick}
                 className="px-3.5 py-2.5 rounded-2xl bg-white/85 hover:bg-emerald-50 border border-emerald-900/10 flex items-center justify-between transition-colors"
               >
-                <span>Path</span>
+                <span>Experience</span>
                 <span className="text-[#1E7E3A] text-[11px]">→</span>
               </a>
               <a

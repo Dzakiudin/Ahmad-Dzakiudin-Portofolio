@@ -37,27 +37,31 @@ export const CvModal: React.FC<CvModalProps> = ({ isOpen, onClose, onShowToast }
         </div>
         <div className="flex items-center gap-3.5">
           <img
-            src="assets/me.png"
+            src="assets/me-avatar.webp"
             alt="Ahmad Dzakiudin"
+            width={56}
+            height={56}
+            loading="lazy"
+            decoding="async"
             className="w-14 h-14 rounded-2xl object-cover border border-emerald-800/20"
           />
           <div>
             <h3 className="font-display-serif text-2xl font-extrabold">Ahmad Dzakiudin</h3>
-            <p className="text-xs text-[#324B3A]">Full-Stack Developer &amp; AI System Builder · UNIBA Madura</p>
+            <p className="text-xs text-[#324B3A]">Software Engineer · Computer Science, UNIBA Madura</p>
           </div>
         </div>
         <div className="grid grid-cols-3 gap-2.5 text-center">
           <div className="p-3 rounded-2xl bg-white border border-emerald-900/10">
-            <div className="font-display-serif text-xl font-extrabold text-[#1E7E3A]">25+</div>
-            <div className="text-[10px] text-[#324B3A] mt-0.5">Shipped Repos</div>
+            <div className="font-display-serif text-xl font-extrabold text-[#1E7E3A]">2019</div>
+            <div className="text-[10px] text-[#324B3A] mt-0.5">IT &amp; Systems Since</div>
           </div>
           <div className="p-3 rounded-2xl bg-white border border-emerald-900/10">
-            <div className="font-display-serif text-xl font-extrabold text-[#1E7E3A]">50k+</div>
-            <div className="text-[10px] text-[#324B3A] mt-0.5">Daily POS Tx</div>
+            <div className="font-display-serif text-xl font-extrabold text-[#1E7E3A]">Go · TS</div>
+            <div className="text-[10px] text-[#324B3A] mt-0.5">Primary Stack</div>
           </div>
           <div className="p-3 rounded-2xl bg-white border border-emerald-900/10">
-            <div className="font-display-serif text-xl font-extrabold text-[#1E7E3A]">Gemini</div>
-            <div className="text-[10px] text-[#324B3A] mt-0.5">AI HPP Engine</div>
+            <div className="font-display-serif text-xl font-extrabold text-[#1E7E3A]">SQL</div>
+            <div className="text-[10px] text-[#324B3A] mt-0.5">PostgreSQL &amp; Redis</div>
           </div>
         </div>
         <div className="text-xs space-y-1.5 text-[#324B3A]">
